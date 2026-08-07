@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/dorn/dev/algorithm-practice/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

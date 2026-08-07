@@ -1,7 +1,12 @@
 #include <cmath>
+#include <cstddef>
 #include <string>
 
 int main(int argc, char *argv[]) {
+  if (argv[1] == NULL) {
+    return 0;
+  }
+
   int n = std::stoi(argv[1]);
   bool *numArray = new bool[n];
   for (int i = 0; i < n; i++) {

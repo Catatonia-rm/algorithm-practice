@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/ImprovedPrimes.dir/link.d "CMakeFiles/ImprovedPrimes.dir/improved-primes.cpp.o" -o ImprovedPrimes
